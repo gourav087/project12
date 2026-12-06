@@ -14,8 +14,6 @@ pipeline {
             steps {
                 echo 'JACIT Kubernetes CI/CD Project'
                 sh 'ls -la'
-                sh 'node --version'
-                sh 'npm --version'
             }
         }
 
